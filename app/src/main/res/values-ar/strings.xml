@@ -1,0 +1,64 @@
+<resources>
+    <string name="app_name">خزنة العائلة</string>
+    
+    <!-- Login Screen -->
+    <string name="login_subtitle">قم بتخزين معلومات عائلتك بأمان</string>
+    <string name="email_hint">البريد الإلكتروني</string>
+    <string name="password_hint">كلمة المرور</string>
+    <string name="login_button">تسجيل الدخول</string>
+    <string name="no_account_register">ليس لديك حساب؟ سجل الآن</string>
+    
+    <!-- Registration Screen -->
+    <string name="create_account">إنشاء حساب</string>
+    <string name="register_subtitle">انضم إلى خزنة عائلتك</string>
+    <string name="full_name_hint">الاسم الكامل</string>
+    <string name="confirm_password_hint">تأكيد كلمة المرور</string>
+    <string name="role_hint">الدور</string>
+    <string name="gender_label">الجنس</string>
+    <string name="male">ذكر</string>
+    <string name="female">أنثى</string>
+    <string name="register_button">تسجيل</string>
+    <string name="already_have_account_login">لديك حساب بالفعل؟ سجل دخولك</string>
+    
+    <!-- Summary Screen -->
+    <string name="confirm_details">تأكيد التفاصيل</string>
+    <string name="confirm_subtitle">يرجى مراجعة معلوماتك</string>
+    <string name="full_name_label">الاسم الكامل:</string>
+    <string name="email_label">البريد الإلكتروني:</string>
+    <string name="role_label">الدور:</string>
+    <string name="gender_label_summary">الجنس:</string>
+    <string name="back_button">رجوع</string>
+    <string name="confirm_button">تأكيد</string>
+    
+    <!-- Home Screen -->
+    <string name="add_new_item">إضافة عنصر جديد</string>
+    <string name="logout">تسجيل الخروج</string>
+    <string name="view_members">عرض الأعضاء</string>
+    <string name="my_account">حسابي</string>
+    
+    <!-- Passwords & Notes -->
+    <string name="no_passwords_yet">لا توجد كلمات مرور بعد. اضغط + للإضافة.</string>
+    <string name="no_notes_yet">لا توجد ملاحظات بعد. اضغط + للإضافة.</string>
+    <string name="title_hint">العنوان</string>
+    <string name="username_hint">اسم المستخدم</string>
+    <string name="password_item_hint">كلمة المرور</string>
+    <string name="content_hint">المحتوى</string>
+    <string name="delete">حذف</string>
+    <string name="edit">تعديل</string>
+    <string name="status_new">جديد</string>
+    <string name="status_in_progress">جاري التنفيذ</string>
+    <string name="status_completed">تم الإنجاز</string>
+    <string name="added_by">أضيف بواسطة: %s</string>
+    <string name="executing_by">يتم التنفيذ بواسطة: %s</string>
+    
+    <!-- Tasks -->
+    <string name="daily_tasks">المهام اليومية</string>
+    <string name="no_tasks_yet">لا توجد مهام بعد.</string>
+    <string name="add_task">إضافة مهمة</string>
+    <string name="task_reminder">تذكير: لديك مهمة لم تكتمل!</string>
+    
+    <!-- Notifications -->
+    <string name="notif_new_password">أضاف %s كلمة مرور جديدة</string>
+    <string name="notif_new_note">أضاف %s ملاحظة جديدة</string>
+    <string name="notif_task_update">%s بدأ بتنفيذ الطلب</string>
+</resources>

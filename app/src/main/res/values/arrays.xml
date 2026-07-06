@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="roles_array">
+        <item>Parent</item>
+        <item>Child</item>
+        <item>Other Family Member</item>
+    </string-array>
+    
+    <string-array name="password_categories">
+        <item>Social Media Account</item>
+        <item>Bank Account</item>
+        <item>Email</item>
+        <item>Website</item>
+        <item>WiFi</item>
+        <item>Device PIN</item>
+        <item>Appliance Code</item>
+    </string-array>
+</resources>
